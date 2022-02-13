@@ -12,7 +12,7 @@
 
 <b>函数 Function</b> `db_info`
 
-<b>初始化登录令牌 ID card Initialization</b><br>
+初始化登录令牌<br>ID card Initialization
 `std::wstring` `_data_src`<br>
 数据源名称，宽体字符<br>
 Data source name, wide character<br>
@@ -23,7 +23,7 @@ Database user name, wide character<br>
 数据库用户密码，宽体字符<br>
 Database user password, wide character<br>
 
-<b>常规初始化登录令牌 ID card Initialization normally</b><br>
+常规初始化登录令牌<br>ID card Initialization normally
 `std::string` `_data_src`<br>
 数据源名称 Data source name<br>
 `std::string` `_user`<br>
